@@ -50,9 +50,13 @@ The interface should be built using Streamlit.
 📌 Project Features
 
 📄 Upload PDF notes
+
 🔍 Semantic search
+
 🤖 LLM question answering
+
 🧠 Reasoning explanation
+
 💬 Chat interface
 
 📌 Example Questions Users Can Ask
